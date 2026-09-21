@@ -106,6 +106,7 @@ This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attributio
 
 ## Versions
 * **2026.09.20** - Corrected layout and updated faceplate. Simplified the coupling between Q1 and Q2 from two capacitors and a resistor to a single capacitor. Not yet verified.
+  * The PCB gerbers were re-posted later the same day with the Cryptid Effects / Ground Fault name block added to the front of the board and some tidied routing. The circuit is identical, so if you grabbed the earlier r2026-09-20 zip it is fine to use.
 
 ---
 Files for this pedal live in the main repository: [Ground-Fault/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Ground-Fault)
