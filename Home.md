@@ -4,7 +4,7 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone. Each page 
 |-------|--------|-----------|-------------|
 | [The Everlasting Tantrum v2](The-Everlasting-Tantrum-v2) | Not verified | 1590BB | My take on an unreleased DOD and Devi Ever collaboration with some fun modifications. |
 | [Biggus Dickus](Biggus-Dickus) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' Biggus Dickus circuit, with a bias trimmer and eyes that light up as you play. |
-| [Ground Fault](Ground-Fault) | **Layout is incorrect, needs to be updated** | 125B | A PCB of Fuzzhugger FX's long out of production Arc Flash, made from a trace on PedalPCB. |
+| [Ground Fault](Ground-Fault) | Not verified (layout corrected 2026.09.20) | 125B | A PCB of Fuzzhugger FX's long out of production Arc Flash, made from a trace on PedalPCB. |
 
 ## Licensing
 

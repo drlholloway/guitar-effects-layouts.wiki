@@ -1,6 +1,6 @@
-### Not Verified, all this can change 
+### Not Verified, all this can change
 
-> ⚠️ **Warning:** **The current layout is incorrect and needs to be updated.** The PCB gerbers have been removed until a corrected version is posted. The faceplate gerbers are still available.
+> ℹ️ **Note:** The layout was corrected on 2026.09.20. If you downloaded `GERBER-Ground-Fault.zip` before then, that layout is incorrect, please use the gerbers below instead.
 
 | Front | Guts |
 |-------|------|
@@ -17,20 +17,29 @@
 
 ## Introduction
 
-Ground Swell is a clone of Fuzzhugger FX's [Arc Flash](https://www.youtube.com/watch?v=OBF0-cEVhbo) pedal that is, sadly, out of production. The [trace](https://forum.pedalpcb.com/threads/fuzzhugger-arc-flash.10081/post-361108) is from the user Almondcity on the PedalPCB forums. The only large changes I've made to the trace is more filtering on the DC input, otherwise it is exactly as presented in the trace. You can learn a little bit more about the circuit [here](https://dirtboxlayouts.blogspot.com/2026/01/fuzzhugger-fx-arcflash.html) and [here](https://home-wrecker.com/bazz.html).
+Ground Fault is a clone of Fuzzhugger FX's [Arc Flash](https://www.youtube.com/watch?v=OBF0-cEVhbo) pedal that is, sadly, out of production. The [trace](https://forum.pedalpcb.com/threads/fuzzhugger-arc-flash.10081/post-361108) is from the user Almondcity on the PedalPCB forums. The only large changes I've made to the trace is more filtering on the DC input, otherwise it is exactly as presented in the trace. You can learn a little bit more about the circuit [here](https://dirtboxlayouts.blogspot.com/2026/01/fuzzhugger-fx-arcflash.html) and [here](https://home-wrecker.com/bazz.html).
 
 ## Schematic
-![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-schematic.png)
+![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-schematic.svg)
 
 ## PCB
-**NOT VERIFIED - LAYOUT IS INCORRECT AND NEEDS TO BE UPDATED**
-![PCB](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-pcb.png)
+**NOT VERIFIED**
+
+| Front | Back |
+|-------|------|
+| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-pcb-front.png) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-pcb-back.png) |
+
+The back is shown as viewed from the back of the board.
+
+Gerbers: [GERBER-Ground-Fault-r2026-09-20.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Ground-Fault/GERBER-Ground-Fault-r2026-09-20.zip)
 
 ## Faceplate
 ![Faceplate](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-faceplate.png)
 
+Gerbers: [GERBER-Ground-Fault-Faceplate-r2026-09-20.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Ground-Fault/GERBER-Ground-Fault-Faceplate-r2026-09-20.zip)
+
 ## Tayda Drill Template
-he pedal is designed to use a 125B enclosure. You can use purchase an enclosure from Tayda and use the following template: [Ground Fault Drill Template](https://drill.taydakits.com/box-designs/new?public_key=VUFTUjk3Z09yUTNtdURocVpsd3NtZz09Cg==).
+The pedal is designed to use a 125B enclosure. You can use purchase an enclosure from Tayda and use the following template: [Ground Fault Drill Template](https://drill.taydakits.com/box-designs/new?public_key=VUFTUjk3Z09yUTNtdURocVpsd3NtZz09Cg==).
 
 ## BOM
 
@@ -40,9 +49,8 @@ he pedal is designed to use a 125B enclosure. You can use purchase an enclosure 
 |----------------|-------|--------------------|
 | R1             | 1M    |  |
 | R2             | 100k  |  |
-| R3             | 1M    |  |
-| R4             | 100k  |  |
-| R5             | 1k    | Current limiting resistor, choose to taste |
+| R3             | 100k  |  |
+| R100           | 4k7   | Current limiting resistor, choose to taste |
 
 ### Capacitors
 
@@ -51,10 +59,9 @@ he pedal is designed to use a 125B enclosure. You can use purchase an enclosure 
 | C1             | 33nF  | Film               |
 | C2             | 10u   | Electrolytic       |
 | C3             | 2u2   | Electrolytic       |
-| C4             | 10u   | Electrolytic       |
 | C5             | 100nF | Film               |
-| C6             | 100u  | Electrolytic       |
 | C7             | 100nF | Film               |
+| C100           | 100u  | Electrolytic       |
 
 ### Diodes
 
@@ -63,8 +70,8 @@ he pedal is designed to use a 125B enclosure. You can use purchase an enclosure 
 | D1             | LED 5mm red | |
 | D2             | 1N34A   |                    |
 | D3             | LED 5mm red | |
-| D4             | 1N5817  |                    |
-| D5             | LED 3mm | Status LED, pick your poison |
+| D100           | 1N5817  |                    |
+| D101           | LED 3mm | Status LED, pick your poison |
 
 ### Transistors
 
@@ -77,22 +84,27 @@ he pedal is designed to use a 125B enclosure. You can use purchase an enclosure 
 
 | Component Name | Value   | Note                 |
 |----------------|---------|----------------------|
-| RV1 - GAIN     | 500kB   | 16mm right angle pot |
-| RV2 - FREQUENCY| 250kA   | 16mm right angle pot |
-| RV3 - LEVEL    | 100kA   | 16mm right angle pot |
-| SW1 - MODE     | DPDT    | On / On              |
+| GAIN           | 500kB   | 16mm right angle pot |
+| FREQUENCY      | 250kA   | 16mm right angle pot |
+| VOLUME         | 100kA   | 16mm right angle pot, labeled LEVEL on the faceplate |
+| U1 - MODE      | DPDT    | On / On              |
+| J1 - POWER     | 2 pin header | To the DC jack  |
 | Footswitch     | 3PDT    |                      |
 | audio jack x2  | mono    |                      |
 | dc jack        | 9v      |                      |
 
 ## Notes
-1. There is a slight difference in the Arc Flash over time. My Arc Flash pedal as R1 connected to lug 3 of RV1 then to ground as opposed to the trace I used from almondcity where it comes off lug 2 of RV1 then to ground. I can't tell a difference between them, so I just kept it the same. If you really want the same version as what I have you can simply leave R1 unoccupied and then solder a 1M resistor to pins 1 and 3 of the RV1 potentiometer.
+1. There is a slight difference in the Arc Flash over time. My Arc Flash pedal has R1 connected to lug 3 of the GAIN pot then to ground as opposed to the trace from almondcity where it comes off lug 2 of the GAIN pot then to ground. I can't tell a difference between them. This layout has R1 on lug 3, the same as my pedal.
+2. The 3PDT foot switch connects to the row of pads at the bottom of the board (IN, GND, SW, OUT). The input and output jacks are wired to the foot switch using a standard true-bypass wiring scheme.
 
 ## Licensing
 
 [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
+
+## Versions
+* **2026.09.20** - Corrected layout and updated faceplate. Not yet verified.
 
 ---
 Files for this pedal live in the main repository: [Ground-Fault/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Ground-Fault)
