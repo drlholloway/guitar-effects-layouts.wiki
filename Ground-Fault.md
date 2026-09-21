@@ -36,6 +36,8 @@ Gerbers: [GERBER-Ground-Fault-r2026-09-20.zip](https://github.com/drlholloway/gu
 ## Faceplate
 ![Faceplate](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-faceplate.png)
 
+The control, jack and Cryptid Effects lettering is exposed copper, so it takes on whatever surface finish you order (silver with HASL, gold with ENIG). The title, border and the 0 / 50 / 100 scale dots around the pots are silkscreen. The status LED shines through the bare FR4 of the hazard triangle, so there is no LED hole to drill.
+
 Gerbers: [GERBER-Ground-Fault-Faceplate-r2026-09-20.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Ground-Fault/GERBER-Ground-Fault-Faceplate-r2026-09-20.zip)
 
 ## Tayda Drill Template
@@ -107,6 +109,7 @@ This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attributio
 ## Versions
 * **2026.09.20** - Corrected layout and updated faceplate. Simplified the coupling between Q1 and Q2 from two capacitors and a resistor to a single capacitor. Not yet verified.
   * The PCB gerbers were re-posted later the same day with the Cryptid Effects / Ground Fault name block added to the front of the board and some tidied routing. The circuit is identical, so if you grabbed the earlier r2026-09-20 zip it is fine to use.
+  * The faceplate gerbers were also re-posted the same day with scale dots around the pots and the control, jack and Cryptid Effects lettering changed from silkscreen to exposed copper. The holes and outline did not change, so the earlier faceplate zip still fits.
 
 ---
 Files for this pedal live in the main repository: [Ground-Fault/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Ground-Fault)
