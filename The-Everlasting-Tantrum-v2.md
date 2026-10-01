@@ -1,7 +1,6 @@
-### Verified, all this can change
 | Front | Guts |
 |-------|------|
-| To Do | To Do |
+| ![Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Everlasting-Tantrum/the-everlasting-tantrum-v2-complete.jpg) | ![Guts](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Everlasting-Tantrum/the-everlasting-tantrum-v2-guts.jpg) |
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -15,7 +14,9 @@
 ## Introduction
 **The Everlasting Tantrum** is my take on an [unreleased fuzz pedal](https://forum.pedalpcb.com/threads/dod-grindhaus-fuzz%E2%80%94-the-mythical-unreleased-gem-of-the-cram-era.18194/) that was designed by DOD and Devi Ever. It was essentially a Hyperion followed by a Big Muff style tone stack and then a booster stage afterwards. I've augmented it with a switch to bypass the tone stack, another switch to allow you to choose between three different Devi Ever fuzzes, and an oscillation potentiometer that lets you introduce feedback into the fuzz circuit itself.
 
-**v2** moves the pedal to a larger 1590BB enclosure with top mounted jacks and adds two new switches, **Q1 Flip** and **Q2 Flip**, that reverse the collector and emitter of the first two transistors for even more misbehaving fuzz textures.
+**v2** moves the pedal to a larger 1590BB enclosure with top mounted jacks and adds two new switches, **Q1 Flip** and **Q2 Flip**, that reverse the collector and emitter of the first two transistors. Flipping them gives a much smoother sounding fuzz with a lot less gain.
+
+You can see the build report [here](https://forum.pedalpcb.com/threads/the-everlasting-tantrum-v2.30484/).
 
 ### Controls
 
@@ -139,7 +140,8 @@ The pedal is designed to use a 1590BB enclosure. Drill template: To Do
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
 
 ## Versions
-* **2026.09.17** - v2: 1590BB enclosure, top mounted jacks, Q1 and Q2 flip switches. Not yet verified.
+* **2026.09.17** - v2: 1590BB enclosure, top mounted jacks, Q1 and Q2 flip switches.
+* **2026.10.01** - v2 verified with a build.
 
 ---
 Files for this pedal live in the main repository: [The-Everlasting-Tantrum/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/The-Everlasting-Tantrum)
