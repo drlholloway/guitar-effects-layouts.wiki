@@ -1,4 +1,4 @@
-### Not Verified, all this can change
+### Verified, all this can change
 | Front | Guts |
 |-------|------|
 | To Do | To Do |
@@ -34,7 +34,6 @@
 ![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Everlasting-Tantrum/the-everlasting-tantrum-v2-schematic.svg)
 
 ## PCB
-**NOT VERIFIED**
 
 | Front | Back |
 |-------|------|
