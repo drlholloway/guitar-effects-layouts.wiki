@@ -37,11 +37,13 @@ You can see the build report [here](https://forum.pedalpcb.com/threads/chuck-d-b
 
 | Front | Back |
 |-------|------|
-| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/MOSFET-Driver-Redux/mosfet-driver-redux-pcb-front-2026-09-15.png) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/MOSFET-Driver-Redux/mosfet-driver-redux-pcb-back-2026-09-15.png) |
+| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/MOSFET-Driver-Redux/mosfet-driver-redux-pcb-front-2026-10-15.png) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/MOSFET-Driver-Redux/mosfet-driver-redux-pcb-back-2026-10-15.png) |
 
 The back is shown as viewed from the back of the board, without the silkscreen artwork so the traces are visible.
 
-Gerbers: [MosfetDriverRedux_r2026-09-15-GERBER.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/MOSFET-Driver-Redux/MosfetDriverRedux_r2026-09-15-GERBER.zip)
+The r2026.10.15 board is the verified r2026.09.15 layout with the "MOSTFET" typo in the board's name label fixed. The traces and parts are unchanged.
+
+Gerbers: [MosfetDriverRedux_r2026-10-15-GERBER.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/MOSFET-Driver-Redux/MosfetDriverRedux_r2026-10-15-GERBER.zip)
 
 ## Faceplate
 ![Faceplate](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/MOSFET-Driver-Redux/mosfet-driver-redux-faceplate-2026-10-15.png)
@@ -146,7 +148,6 @@ The pedal is designed to use a 125B enclosure. Drill template: To Do
 2. The Gain trimmer sets how hard the second MOSFET stage drives. Set it with Drive and Voice where you play most and leave it.
 3. This circuit has a lot of gain, so keep the input and output wiring as far apart as you can. With everything turned up, even a fraction of a picofarad between the output and input wires can make it squeal.
 4. The 3PDT foot switch connects to the row of pads at the bottom of the board (JI, IN, GND, SW, OUT, JO) and can be wired using a standard true-bypass wiring scheme or a 3PDT breakout board. Ground the board's input in bypass, as the standard wiring does.
-5. The board's silkscreen says "MOSTFET DRIVER REDUX". It's a typo on the silkscreen only, the board is fine.
 
 ## Licensing
 
@@ -156,7 +157,7 @@ This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attributio
 
 ## Versions
 * **2026.09.15** - PCB, verified with a build.
-* **2026.10.15** - Faceplate: pot holes moved to match the board, Voice switch labels changed to Tight / Lo / Loud.
+* **2026.10.15** - PCB: fixed the "MOSTFET" typo in the board's name label. Faceplate: pot holes moved to match the board, Voice switch labels changed to Tight / Lo / Loud.
 
 ---
 Files for this pedal live in the main repository: [MOSFET-Driver-Redux/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/MOSFET-Driver-Redux)
