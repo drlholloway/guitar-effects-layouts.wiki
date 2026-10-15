@@ -18,6 +18,7 @@
 * [[MXR Distortion+|EfektPol-MXR-Distortion-Plus]]
 * [[ProCo Rat|EfektPol-ProCo-Rat]]
 * [[Univox Super-Fuzz|EfektPol-Univox-Super-Fuzz]]
+* [EfektPol on Instagram](https://www.instagram.com/efektpol/)
 
 **Links**
 * [Main repository](https://github.com/drlholloway/guitar-effects-layouts)

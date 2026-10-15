@@ -7,7 +7,7 @@
 4. [Notes](#notes)
 
 ## Introduction
-**Fulltone OCD** is a turret board layout of the Fulltone OCD by **EfektPol**, who shared it to be hosted here. Fulltone's OCD: a 4558 op-amp drive with a pair of 2N7000 MOSFETs as clippers and an HP/LP switch.
+**Fulltone OCD** is a turret board layout of the Fulltone OCD by **EfektPol** ([@efektpol on Instagram](https://www.instagram.com/efektpol/)), who shared it to be hosted here. Fulltone's OCD: a 4558 op-amp drive with a pair of 2N7000 MOSFETs as clippers and an HP/LP switch.
 
 The layout is a DIY Layout Creator drawing of two terminal strips. It is not covered by this wiki's Creative Commons license and belongs to EfektPol.
 
@@ -106,7 +106,7 @@ The image is rendered from the layout file. Electrolytic capacitors show their n
 
 ## Licensing
 
-This layout is by EfektPol and is hosted here with their permission. It is not covered by this wiki's Creative Commons license.
+This layout is by EfektPol and is hosted here with their permission. It is not covered by this wiki's Creative Commons license. To get in touch with EfektPol, message [@efektpol on Instagram](https://www.instagram.com/efektpol/).
 
 ---
 Files for this layout live in the main repository: [EfektPol-Turret-Layouts/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/EfektPol-Turret-Layouts)

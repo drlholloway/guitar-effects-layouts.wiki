@@ -7,7 +7,7 @@
 4. [Notes](#notes)
 
 ## Introduction
-**DOD 250 Overdrive Preamp** is a turret board layout of the DOD 250 Overdrive Preamp by **EfektPol**, who shared it to be hosted here. The grey-box DOD 250: a 741 op-amp gain stage into a pair of silicon clipping diodes.
+**DOD 250 Overdrive Preamp** is a turret board layout of the DOD 250 Overdrive Preamp by **EfektPol** ([@efektpol on Instagram](https://www.instagram.com/efektpol/)), who shared it to be hosted here. The grey-box DOD 250: a 741 op-amp gain stage into a pair of silicon clipping diodes.
 
 The layout is a DIY Layout Creator drawing of two terminal strips. It is not covered by this wiki's Creative Commons license and belongs to EfektPol.
 
@@ -92,7 +92,7 @@ The image is rendered from the layout file. Electrolytic capacitors show their n
 
 ## Licensing
 
-This layout is by EfektPol and is hosted here with their permission. It is not covered by this wiki's Creative Commons license.
+This layout is by EfektPol and is hosted here with their permission. It is not covered by this wiki's Creative Commons license. To get in touch with EfektPol, message [@efektpol on Instagram](https://www.instagram.com/efektpol/).
 
 ---
 Files for this layout live in the main repository: [EfektPol-Turret-Layouts/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/EfektPol-Turret-Layouts)
