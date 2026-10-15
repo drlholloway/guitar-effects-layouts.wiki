@@ -16,6 +16,20 @@ Boards other designers share for free, hosted here with their permission. They a
 | [Boneyard Hoof](Boneyard-Hoof) | Chuck D. Bones | Naegele Audio | Chuck's reworked EarthQuaker Devices Hoof: low-gain germanium clipping stages, a usable tone stack and a Fat switch. |
 | [Hybrid Fuzz Driver Deluxe](Hybrid-Fuzz-Driver-Deluxe) | Chuck D. Bones | Naegele Audio | Chuck's six-knob take on the Skreddy Hybrid Fuzz Driver, with a germanium second stage and a bias trimmer. |
 
+## Hosted turret layouts
+
+Turret board layouts by EfektPol, drawn in DIY Layout Creator and hosted here with their permission. They are not covered by this wiki's Creative Commons license. Each page has a render of the layout, the layout file and the parts list.
+
+| Layout | Original | Description |
+|--------|----------|-------------|
+| [DOD 250 Overdrive Preamp](EfektPol-DOD-250) | DOD 250 Overdrive Preamp | The grey-box DOD 250: a 741 op-amp gain stage into a pair of silicon clipping diodes. |
+| [Dunlop GCB-95 Cry Baby](EfektPol-Dunlop-GCB-95) | Dunlop GCB-95 Cry Baby | The Cry Baby wah: an inductor-based resonant filter swept by the treadle pot. |
+| [Fulltone OCD](EfektPol-Fulltone-OCD) | Fulltone OCD | Fulltone's OCD: a 4558 op-amp drive with a pair of 2N7000 MOSFETs as clippers and an HP/LP switch. |
+| [Green Russian Big Muff](EfektPol-Green-Russian-Big-Muff) | Electro-Harmonix Big Muff Pi (Green Russian) | The Sovtek Green Russian Big Muff Pi: four transistors, two clipping stages and the Big Muff tone control. |
+| [MXR Distortion+](EfektPol-MXR-Distortion-Plus) | MXR Distortion+ | The MXR Distortion+: a 741 op-amp gain stage into germanium clipping diodes. |
+| [ProCo Rat](EfektPol-ProCo-Rat) | ProCo Rat | The ProCo Rat: an LM308 op-amp gain stage, silicon clipping diodes, the Filter control and a JFET output buffer. |
+| [Univox Super-Fuzz](EfektPol-Univox-Super-Fuzz) | Univox Super-Fuzz | The Univox Super-Fuzz: a transistor octave fuzz with a full-wave rectifier and a mid-scooped tone. |
+
 ## Licensing
 
 [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)

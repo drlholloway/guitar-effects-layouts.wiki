@@ -10,5 +10,14 @@
 * [[Boneyard Hoof|Boneyard-Hoof]]
 * [[Hybrid Fuzz Driver Deluxe|Hybrid-Fuzz-Driver-Deluxe]]
 
+**Turret layouts (EfektPol)**
+* [[DOD 250 Overdrive Preamp|EfektPol-DOD-250]]
+* [[Dunlop GCB-95 Cry Baby|EfektPol-Dunlop-GCB-95]]
+* [[Fulltone OCD|EfektPol-Fulltone-OCD]]
+* [[Green Russian Big Muff|EfektPol-Green-Russian-Big-Muff]]
+* [[MXR Distortion+|EfektPol-MXR-Distortion-Plus]]
+* [[ProCo Rat|EfektPol-ProCo-Rat]]
+* [[Univox Super-Fuzz|EfektPol-Univox-Super-Fuzz]]
+
 **Links**
 * [Main repository](https://github.com/drlholloway/guitar-effects-layouts)
