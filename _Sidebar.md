@@ -2,9 +2,9 @@
 
 **Pedals**
 * [[Biggus Dickus|Biggus-Dickus]]
+* [[The Everlasting Tantrum v2|The-Everlasting-Tantrum-v2]]
 * [[Ground Fault|Ground-Fault]]
 * [[MOSFET Driver Redux|MOSFET-Driver-Redux]]
-* [[The Everlasting Tantrum v2|The-Everlasting-Tantrum-v2]]
 
 **Hosted boards**
 * [[Boneyard Hoof|Boneyard-Hoof]]
