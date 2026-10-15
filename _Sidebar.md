@@ -5,5 +5,9 @@
 * [[Biggus Dickus|Biggus-Dickus]]
 * [[Ground Fault|Ground-Fault]]
 
+**Hosted boards**
+* [[Boneyard Hoof|Boneyard-Hoof]]
+* [[Hybrid Fuzz Driver Deluxe|Hybrid-Fuzz-Driver-Deluxe]]
+
 **Links**
 * [Main repository](https://github.com/drlholloway/guitar-effects-layouts)

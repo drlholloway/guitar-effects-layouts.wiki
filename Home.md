@@ -6,8 +6,17 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone. Each page 
 | [Biggus Dickus](Biggus-Dickus) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' Biggus Dickus circuit, with a bias trimmer and eyes that light up as you play. |
 | [Ground Fault](Ground-Fault) | Not verified (layout corrected 2026.09.20) | 125B | A PCB of Fuzzhugger FX's long out of production Arc Flash, made from a trace on PedalPCB. |
 
+## Hosted boards
+
+Boards other designers share for free, hosted here with their permission. They are not covered by this wiki's Creative Commons license; each page credits the designers.
+
+| Pedal | Circuit | PCB | Description |
+|-------|---------|-----|-------------|
+| [Boneyard Hoof](Boneyard-Hoof) | Chuck D. Bones | PedalBuilder | Chuck's reworked EarthQuaker Devices Hoof: low-gain germanium clipping stages, a usable tone stack and a Fat switch. |
+| [Hybrid Fuzz Driver Deluxe](Hybrid-Fuzz-Driver-Deluxe) | Chuck D. Bones | PedalBuilder | Chuck's six-knob take on the Skreddy Hybrid Fuzz Driver, with a germanium second stage and a bias trimmer. |
+
 ## Licensing
 
 [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-These layouts are licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
+My own layouts (the first table) are licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
