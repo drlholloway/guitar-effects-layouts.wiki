@@ -1,5 +1,5 @@
 > [!NOTE]
-> This board is hosted here with permission. The circuit is [Chuck D. Bones'](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-hybrid-fuzz-driver-deluxe.25456/) and the PCB was laid out by [PedalBuilder](https://forum.pedalpcb.com/members/pedalbuilder.487/) (Naegele Audio). The Creative Commons license on the rest of this wiki does not cover it.
+> This board is hosted here with permission. The circuit is [Chuck D. Bones'](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-hybrid-fuzz-driver-deluxe.25456/) and the PCB was laid out by Naegele Audio ([PedalBuilder](https://forum.pedalpcb.com/members/pedalbuilder.487/) on the PedalPCB forum). The Creative Commons license on the rest of this wiki does not cover it.
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -12,7 +12,7 @@
 ## Introduction
 **Hybrid Fuzz Driver Deluxe** is Chuck D. Bones' expanded take on the Skreddy Hybrid Fuzz Driver, a germanium and silicon fuzz-drive. Chuck went back to a BJT input stage because it cleans up well with the guitar's volume knob, kept the Mid Boost knob as Gain (the mids get more focused as it goes up), gave the Fuzz control more range, and added a cut-only Midrange control, a pair of buffers and a Big Muff style Treble control that both cuts and boosts. Six knobs, and they all do something good.
 
-PedalBuilder laid out this PCB for Chuck's circuit, checked it against his schematic, and added a bias pad for measuring Q3's collector voltage. The gerbers were shared in [Chuck's thread](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-hybrid-fuzz-driver-deluxe.25456/).
+Naegele Audio laid out this PCB for Chuck's circuit, checked it against his schematic, and added a bias pad for measuring Q3's collector voltage. The gerbers were shared in [Chuck's thread](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-hybrid-fuzz-driver-deluxe.25456/).
 
 Chuck's schematic and build notes are in [his thread](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-hybrid-fuzz-driver-deluxe.25456/).
 
@@ -41,7 +41,7 @@ Gerbers: [Gerber_Boneyard-Hybrid-Fuzz-Driver_PCB_Boneyard-Hybrid-Fuzz-Driver_202
 If you order from JLCPCB, choose "Remove Mark" for the "Mark on PCB" setting.
 
 ## Tayda Drill Template
-PedalBuilder's drill template: [Hybrid Fuzz Driver Deluxe on Tayda](https://drill.taydakits.com/box-designs/new?public_key=S05WU21uQytpUDFJSVRaZlpqOG8yQT09Cg==)
+Naegele Audio's drill template: [Hybrid Fuzz Driver Deluxe on Tayda](https://drill.taydakits.com/box-designs/new?public_key=S05WU21uQytpUDFJSVRaZlpqOG8yQT09Cg==)
 
 ## BOM
 
@@ -122,11 +122,11 @@ PedalBuilder's drill template: [Hybrid Fuzz Driver Deluxe on Tayda](https://dril
 ## Notes
 
 1. Biasing: set TRIM1 with a meter on the BIAS pad (Q3's collector), following the voltage Chuck gives in his thread.
-2. Q3 is a germanium transistor with an EBC pinout. PedalBuilder used a General Instrument 2N1304 (hFE 57, leakage 13µA); a low-gain silicon part works in a pinch.
+2. Q3 is a germanium transistor with an EBC pinout. Naegele Audio used a General Instrument 2N1304 (hFE 57, leakage 13µA); a low-gain silicon part works in a pinch.
 3. The 3PDT footswitch connects to the IN, GND, LED and OUT pads at the bottom of the board.
 
 ## Credits
-Circuit by Chuck D. Bones, from the Skreddy Hybrid Fuzz Driver. PCB layout and BOM by PedalBuilder (Naegele Audio), hosted here with permission; the board is not covered by this wiki's Creative Commons license. For PedalBuilder's other boards, [message PedalBuilder on the PedalPCB forum](https://forum.pedalpcb.com/members/pedalbuilder.487/).
+Circuit by Chuck D. Bones, from the Skreddy Hybrid Fuzz Driver. PCB layout and BOM by Naegele Audio, hosted here with permission; the board is not covered by this wiki's Creative Commons license. Naegele Audio also sells PCBs for other circuits, plus relay bypass and I/O boards: [message PedalBuilder on the PedalPCB forum](https://forum.pedalpcb.com/members/pedalbuilder.487/).
 
 ---
 Files for this pedal live in the main repository: [Hybrid-Fuzz-Driver-Deluxe/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Hybrid-Fuzz-Driver-Deluxe)

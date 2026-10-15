@@ -12,8 +12,8 @@ Boards other designers share for free, hosted here with their permission. They a
 
 | Pedal | Circuit | PCB | Description |
 |-------|---------|-----|-------------|
-| [Boneyard Hoof](Boneyard-Hoof) | Chuck D. Bones | PedalBuilder | Chuck's reworked EarthQuaker Devices Hoof: low-gain germanium clipping stages, a usable tone stack and a Fat switch. |
-| [Hybrid Fuzz Driver Deluxe](Hybrid-Fuzz-Driver-Deluxe) | Chuck D. Bones | PedalBuilder | Chuck's six-knob take on the Skreddy Hybrid Fuzz Driver, with a germanium second stage and a bias trimmer. |
+| [Boneyard Hoof](Boneyard-Hoof) | Chuck D. Bones | Naegele Audio | Chuck's reworked EarthQuaker Devices Hoof: low-gain germanium clipping stages, a usable tone stack and a Fat switch. |
+| [Hybrid Fuzz Driver Deluxe](Hybrid-Fuzz-Driver-Deluxe) | Chuck D. Bones | Naegele Audio | Chuck's six-knob take on the Skreddy Hybrid Fuzz Driver, with a germanium second stage and a bias trimmer. |
 
 ## Licensing
 

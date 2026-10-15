@@ -1,5 +1,5 @@
 > [!NOTE]
-> This board is hosted here with permission. The circuit is [Chuck D. Bones'](https://forum.pedalpcb.com/threads/the-week-on-the-breadboard-eqd-hoof-boneyard-mod.21830/) and the PCB was laid out by [PedalBuilder](https://forum.pedalpcb.com/members/pedalbuilder.487/) (Naegele Audio). The Creative Commons license on the rest of this wiki does not cover it.
+> This board is hosted here with permission. The circuit is [Chuck D. Bones'](https://forum.pedalpcb.com/threads/the-week-on-the-breadboard-eqd-hoof-boneyard-mod.21830/) and the PCB was laid out by Naegele Audio ([PedalBuilder](https://forum.pedalpcb.com/members/pedalbuilder.487/) on the PedalPCB forum). The Creative Commons license on the rest of this wiki does not cover it.
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -12,7 +12,7 @@
 ## Introduction
 **Boneyard Hoof** is Chuck D. Bones' reworking of the EarthQuaker Devices Hoof, a Big Muff with germanium transistors and LEDs in the clipping stages. Chuck revisited the design on the breadboard: low-gain germanium transistors in the clipping stages keep the distortion from ever getting harsh, the tone stack values were changed so the Tone and Mids (Shift) controls are usable over their whole range, a Voice (Fat) switch at the input clears up the Big Muff's bottom end for humbuckers, and the Volume control moved ahead of a JFET last stage so the output never saturates.
 
-PedalBuilder laid out this PCB for Chuck's circuit and shared the gerbers in [Chuck's thread](https://forum.pedalpcb.com/threads/the-week-on-the-breadboard-eqd-hoof-boneyard-mod.21830/). The silkscreen calls it the Pink Panther.
+Naegele Audio laid out this PCB for Chuck's circuit and shared the gerbers in [Chuck's thread](https://forum.pedalpcb.com/threads/the-week-on-the-breadboard-eqd-hoof-boneyard-mod.21830/). The silkscreen calls it the Pink Panther.
 
 Chuck's schematic and build notes are in [his thread](https://forum.pedalpcb.com/threads/the-week-on-the-breadboard-eqd-hoof-boneyard-mod.21830/).
 
@@ -37,7 +37,7 @@ Rendered from the gerbers.
 Gerbers: [Boneyard-Hoof-PedalBuilder-GERBER.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Boneyard-Hoof/Boneyard-Hoof-PedalBuilder-GERBER.zip)
 
 ## Tayda Drill Template
-PedalBuilder's drill template: [Boneyard Hoof on Tayda](https://drill.taydakits.com/box-designs/new?public_key=Vys1dE9PMVpzUmN5b3g5Y1poTkhHdz09Cg==)
+Naegele Audio's drill template: [Boneyard Hoof on Tayda](https://drill.taydakits.com/box-designs/new?public_key=Vys1dE9PMVpzUmN5b3g5Y1poTkhHdz09Cg==)
 
 ## BOM
 
@@ -105,7 +105,7 @@ PedalBuilder's drill template: [Boneyard Hoof on Tayda](https://drill.taydakits.
 
 | Component Name | Value   | Note               |
 |----------------|---------|--------------------|
-| Q1             | BC549C  | PedalBuilder's had an hFE of 550 |
+| Q1             | BC549C  | Naegele Audio's build had an hFE of 550 |
 | Q2             | MP35    | Low-gain germanium, hFE around 50 |
 | Q3             | MP35    | Low-gain germanium, hFE around 50 |
 | Q4             | 2N7000  |                    |
@@ -125,12 +125,12 @@ PedalBuilder's drill template: [Boneyard Hoof on Tayda](https://drill.taydakits.
 
 ## Notes
 
-1. Q2 and Q3 are the clipping stages. Chuck found low-gain germanium works best there (he used MP38s with an hFE of 50 to 55, PedalBuilder used MP35s with an hFE around 50 and leakage around 100µA). Higher gain parts like a 2N1308 were too nasty.
+1. Q2 and Q3 are the clipping stages. Chuck found low-gain germanium works best there (he used MP38s with an hFE of 50 to 55, Naegele Audio used MP35s with an hFE around 50 and leakage around 100µA). Higher gain parts like a 2N1308 were too nasty.
 2. Chuck warns against lowering the resistor in series with the Voice (Fat) cap too far: at 10k it resonated with the pickup's inductance and gave a stuck-wah honk.
 3. The 3PDT footswitch connects to the IN, GND, LED and OUT pads at the bottom of the board.
 
 ## Credits
-Circuit by Chuck D. Bones, from the EarthQuaker Devices Hoof. PCB layout and BOM by PedalBuilder (Naegele Audio), hosted here with permission; the board is not covered by this wiki's Creative Commons license. For PedalBuilder's other boards, [message PedalBuilder on the PedalPCB forum](https://forum.pedalpcb.com/members/pedalbuilder.487/).
+Circuit by Chuck D. Bones, from the EarthQuaker Devices Hoof. PCB layout and BOM by Naegele Audio, hosted here with permission; the board is not covered by this wiki's Creative Commons license. Naegele Audio also sells PCBs for other circuits, plus relay bypass and I/O boards: [message PedalBuilder on the PedalPCB forum](https://forum.pedalpcb.com/members/pedalbuilder.487/).
 
 ---
 Files for this pedal live in the main repository: [Boneyard-Hoof/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Boneyard-Hoof)
