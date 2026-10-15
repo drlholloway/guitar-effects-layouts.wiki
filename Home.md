@@ -18,7 +18,7 @@ Boards other designers share for free, hosted here with their permission. They a
 
 ## Hosted turret layouts
 
-Turret board layouts by EfektPol ([@efektpol on Instagram](https://www.instagram.com/efektpol/)), drawn in DIY Layout Creator and hosted here with their permission. They are not covered by this wiki's Creative Commons license. Each page has a render of the layout, the layout file and the parts list.
+Turret board layouts by EfektPol ([@efektpol on Instagram](https://www.instagram.com/efektpol/)), drawn in DIY Layout Creator and shared under the same Creative Commons BY-NC-SA 4.0 license as my own layouts, with credit to EfektPol. Each page has a render of the layout, the layout file and the parts list.
 
 | Layout | Original | Description |
 |--------|----------|-------------|
@@ -34,4 +34,4 @@ Turret board layouts by EfektPol ([@efektpol on Instagram](https://www.instagram
 
 [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-My own layouts (the first table) are licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
+My own layouts (the first table) and EfektPol's turret layouts are licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).

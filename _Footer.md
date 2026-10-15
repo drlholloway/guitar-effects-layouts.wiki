@@ -1,1 +1,1 @@
-My own layouts are licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); hosted boards belong to their designers · Files in the [main repository](https://github.com/drlholloway/guitar-effects-layouts)
+My own layouts and EfektPol's turret layouts are licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); hosted boards belong to their designers · Files in the [main repository](https://github.com/drlholloway/guitar-effects-layouts)
