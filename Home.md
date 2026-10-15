@@ -4,6 +4,7 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone. Each page 
 |-------|--------|-----------|-------------|
 | [The Everlasting Tantrum v2](The-Everlasting-Tantrum-v2) | Verified | 1590BB | My take on an unreleased DOD and Devi Ever collaboration with some fun modifications. |
 | [Biggus Dickus](Biggus-Dickus) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' Biggus Dickus circuit, with a bias trimmer and eyes that light up as you play. |
+| [MOSFET Driver Redux](MOSFET-Driver-Redux) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' MOSFET Driver Redux, a Timmy style op-amp stage into two MOSFET gain stages, with a Tube Driver styled faceplate. |
 | [Ground Fault](Ground-Fault) | Not verified (layout corrected 2026.09.20) | 125B | A PCB of Fuzzhugger FX's long out of production Arc Flash, made from a trace on PedalPCB. |
 
 ## Hosted boards

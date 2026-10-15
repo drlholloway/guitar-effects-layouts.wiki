@@ -3,6 +3,7 @@
 **Pedals**
 * [[The Everlasting Tantrum v2|The-Everlasting-Tantrum-v2]]
 * [[Biggus Dickus|Biggus-Dickus]]
+* [[MOSFET Driver Redux|MOSFET-Driver-Redux]]
 * [[Ground Fault|Ground-Fault]]
 
 **Hosted boards**
