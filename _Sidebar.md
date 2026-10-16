@@ -6,6 +6,13 @@
 * [[Ground Fault|Ground-Fault]]
 * [[MOSFET Driver Redux|MOSFET-Driver-Redux]]
 
+**Utility boards**
+* [[3PDT All Lugs|3PDT-All-Lugs]]
+* [[3PDT Kitchen Sink Board|3PDT-Kitchen-Sink-Board]]
+* [[3PDT LED Board|3PDT-LED-Board]]
+* [[3PDT Utility Board|3PDT-Utility-Board]]
+* [[4PDT Order Switcher|4PDT-Order-Switcher]]
+
 **Hosted boards**
 * [[Boneyard Hoof|Boneyard-Hoof]]
 * [[Hybrid Fuzz Driver Deluxe|Hybrid-Fuzz-Driver-Deluxe]]

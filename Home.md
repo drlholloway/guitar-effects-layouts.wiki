@@ -7,6 +7,18 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone. Each page 
 | [Ground Fault](Ground-Fault) | Not verified (layout corrected 2026.09.20) | 125B | A PCB of Fuzzhugger FX's long out of production Arc Flash, made from a trace on PedalPCB. |
 | [MOSFET Driver Redux](MOSFET-Driver-Redux) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' MOSFET Driver Redux, a Timmy style op-amp stage into two MOSFET gain stages, with a Tube Driver styled faceplate. |
 
+## Utility boards
+
+Footswitch and toggle boards that make the off-board wiring of a pedal easier.
+
+| Board | Status | Description |
+|-------|--------|-------------|
+| [3PDT All Lugs](3PDT-All-Lugs) | Verified | A 3PDT footswitch board that brings all nine lugs out to a numbered row of pads, for any wiring you like. |
+| [3PDT Kitchen Sink Board](3PDT-Kitchen-Sink-Board) | Verified | A 3PDT footswitch board with pads for everything: DC jack, input and output jacks, battery, LED (with its resistor) and the effect board. |
+| [3PDT LED Board](3PDT-LED-Board) | Verified | A 3PDT footswitch board with the status LED, its resistor and a brightness trimmer on the board. |
+| [3PDT Utility Board](3PDT-Utility-Board) | Verified | A small true bypass 3PDT footswitch board with JI / In / Gnd / Sw / Out / JO pads. |
+| [4PDT Order Switcher](4PDT-Order-Switcher) | Not verified | A toggle switch board that swaps the order of two effects (S1 then S2, or S2 then S1), with a bicolor LED that shows which order is selected. |
+
 ## Hosted boards
 
 Boards other designers share for free, hosted here with their permission. They are not covered by this wiki's Creative Commons license; each page credits the designers.
@@ -34,4 +46,4 @@ Turret board layouts by EfektPol ([@efektpol on Instagram](https://www.instagram
 
 [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-My own layouts (the first table) and EfektPol's turret layouts are licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
+My own layouts (the pedal and utility board tables) and EfektPol's turret layouts are licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
