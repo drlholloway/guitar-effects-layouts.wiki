@@ -10,7 +10,7 @@
 
 ## Introduction
 
-The 3PDT LED Board is a true bypass footswitch board that carries its own status LED. The LED, its current limiting resistor and a 10k brightness trimmer all sit on the board, so you can set the LED brightness once the pedal is boxed up without touching the effect board.
+The 3PDT LED Board is a true bypass footswitch board that carries its own status LED. The LED, its current limiting resistor and a 10k brightness trimmer all sit on the board, so you can set the LED brightness once the pedal is boxed up without touching the effect board. It is wired the same as PedalPCB's 3PDT LED board with trimmer, so it drops into PedalPCB-style builds.
 
 ## Schematic
 ![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/3PDT-LED-Board/3pdt-led-board-schematic.svg)
@@ -32,7 +32,7 @@ Gerbers: [GERBER-3PDT-LED-Board-r2026-08-14.zip](https://github.com/drlholloway/
 | JI | Input jack tip |
 | IN | To the effect input |
 | - | Ground |
-| SW | LED supply: connect to +9 V |
+| SW | LED supply (+9 V): connect to the effect board's SW pad with its CLR and LED pads jumpered |
 | OUT | From the effect output |
 | JO | Output jack tip |
 | JOG | Output jack ground |
@@ -59,7 +59,7 @@ Gerbers: [GERBER-3PDT-LED-Board-r2026-08-14.zip](https://github.com/drlholloway/
 | U1 | 3PDT | Footswitch |
 
 ## Notes
-1. The SW pad feeds the LED (SW, R1, the trimmer, the LED, then the footswitch to ground), so wire it to +9 V. This is different from boards that put the LED on the effect board and use SW as the LED's ground return.
+1. It works the same way as PedalPCB's [3PDT LED board with trimmer](https://www.pedalpcb.com/product/pcb595/). On the effect board, jumper the CLR and LED pads (leave the resistor and LED off) so its SW pad carries +9 V, then connect it to SW here. The LED, R1 and the trimmer on this board set the brightness (SW, R1, the trimmer, the LED, then the footswitch to ground).
 2. The effect input is grounded in bypass.
 3. The 3PDT and the LED mount on the side with the "If you can read this you mounted the 3PDT on the wrong side" warning; the switch body covers it when it is on the right side.
 
