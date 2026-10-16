@@ -1,6 +1,6 @@
 ### Not Verified, all this can change
 
-> ℹ️ **Note:** This board hasn't been built yet, but its order switching and LED wiring are the same as in my Twosome build, which I have built and verified.
+> ℹ️ **Note:** This board hasn't been built yet, but its order switching and LED wiring were verified as part of another build.
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -72,7 +72,7 @@ Gerbers: [GERBER-4PDT-Order-Switcher-r2026-10-16.zip](https://github.com/drlholl
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
 
 ## Versions
-* **2026.10.16** - First release. The board itself hasn't been built yet; the switch wiring was verified in my Twosome build.
+* **2026.10.16** - First release. The board itself hasn't been built yet; the switch wiring was verified as part of another build.
 
 ---
 Files for this board live in the main repository: [Utility-Boards/4PDT-Order-Switcher/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Utility-Boards/4PDT-Order-Switcher)
