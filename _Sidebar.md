@@ -5,6 +5,7 @@
 * [[The Everlasting Tantrum v2|The-Everlasting-Tantrum-v2]]
 * [[Ground Fault|Ground-Fault]]
 * [[MOSFET Driver Redux|MOSFET-Driver-Redux]]
+* [[Proteus]]
 
 **Utility boards**
 * [[3PDT All Lugs|3PDT-All-Lugs]]
