@@ -24,6 +24,13 @@ Layout file: [efektpol-dunlop-gcb-95.diy](https://github.com/drlholloway/guitar-
 
 The image is rendered from the layout file. Electrolytic capacitors show their negative stripe and diodes their cathode band at the marked end.
 
+### Revisions
+
+| Date | Change |
+|------|--------|
+| 2026-10-26 | EfektPol's updated layout: R14 (470k) and the green wire to the 220nF output capacitor now start on Q2's collector turret, alongside R8, instead of the turret with R9 (82k). If you built from the earlier layout, move both. |
+| 2026-10-15 | First version hosted here. |
+
 ## BOM
 
 ### Resistors
