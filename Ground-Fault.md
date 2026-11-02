@@ -1,6 +1,4 @@
-### Not Verified, all this can change
-
-> ℹ️ **Note:** The layout was corrected on 2026.09.20. If you downloaded `GERBER-Ground-Fault.zip` before then, that layout is incorrect, please use the gerbers below instead. The r2026.11.01 board only changes the power header (see [Versions](#versions)); the r2026-09-20 gerbers are still a working board.
+> ℹ️ **Note:** The layout was corrected on 2026.09.20. If you downloaded `GERBER-Ground-Fault.zip` before then, that layout is incorrect, please use the gerbers below instead. The r2026.11.01 board only changes the power header (see [Versions](#versions)); the r2026-09-20 gerbers have the same circuit, but only the r2026.11.01 board has been built and verified.
 
 | Front | Guts |
 |-------|------|
@@ -23,7 +21,7 @@ Ground Fault is a clone of Fuzzhugger FX's [Arc Flash](https://www.youtube.com/w
 ![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Ground-Fault/ground-fault-schematic.svg)
 
 ## PCB
-**NOT VERIFIED**
+The r2026.11.01 board is verified with a build.
 
 | Front | Back |
 |-------|------|
@@ -108,7 +106,7 @@ The pedal is designed to use a 125B enclosure. You can use purchase an enclosure
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
 
 ## Versions
-* **2026.11.01** - The 2-pin power header (J1) is now a 4-pin header (J2) with ground pins for the input and output jacks on either side of the DC pins. The routing was redone to suit; the circuit is otherwise identical. Not yet verified.
+* **2026.11.01** - The 2-pin power header (J1) is now a 4-pin header (J2) with ground pins for the input and output jacks on either side of the DC pins. The routing was redone to suit; the circuit is otherwise identical. Verified with a build.
 * **2026.10.23** - Faceplate only: added 1 mm pilot holes at the center of every milled hole so the drill file is not empty. Nothing else on the faceplate changed, so the r2026-09-20 faceplate fits the same.
 * **2026.09.20** - Corrected layout and updated faceplate. Simplified the coupling between Q1 and Q2 from two capacitors and a resistor to a single capacitor. Not yet verified.
   * The PCB gerbers were re-posted later the same day with the Cryptid Effects / Ground Fault name block added to the front of the board and some tidied routing. The circuit is identical, so if you grabbed the earlier r2026-09-20 zip it is fine to use.
