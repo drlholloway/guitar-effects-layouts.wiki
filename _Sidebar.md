@@ -4,6 +4,7 @@
 * [[Biggus Dickus|Biggus-Dickus]]
 * [[The Everlasting Tantrum v2|The-Everlasting-Tantrum-v2]]
 * [[Ground Fault|Ground-Fault]]
+* [[Hodag]]
 * [[MOSFET Driver Redux|MOSFET-Driver-Redux]]
 * [[Proteus]]
 
