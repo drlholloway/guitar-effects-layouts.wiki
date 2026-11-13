@@ -12,9 +12,7 @@
 7. [Notes](#notes)
 
 ## Introduction
-**Supreme Fart Machine** is a PCB and faceplate for [Chuck D. Bones'](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-ehx-ripped-speaker.30266/) reworking of the EHX Ripped Speaker. Chuck dropped the op-amps and the input buffer, redid the fuzz, and swapped the active tone circuit for a Big Muff style tone control followed by a BS170 MOSFET buffer. The Rip control moves the bias of Q3 from cutoff to saturation, so it goes from a splatty, gated fuzz to wide open. It has over 80 dB of gain, so there's no clean setting unless you roll the guitar's volume back. The name is Chuck's: "Ripper Fuzz" was already taken. The circuit design is all Chuck's (Celestial Engineering on the board and faceplate).
-
-The faceplate has a Minion with a fart gun on it, and his goggle eye lights up with the status LED.
+**Supreme Fart Machine** is a PCB for [Chuck D. Bones'](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-ehx-ripped-speaker.30266/) reworking of the EHX Ripped Speaker. Chuck dropped the op-amps and the input buffer, redid the fuzz, and swapped the active tone circuit for a Big Muff style tone control followed by a BS170 MOSFET buffer. The Rip control moves the bias of Q3 from cutoff to saturation, so it goes from a splatty, gated fuzz to wide open. It has over 80 dB of gain, so there's no clean setting unless you roll the guitar's volume back. The name is Chuck's: "Ripper Fuzz" was already taken. The circuit design is all Chuck's (Celestial Engineering on the board).
 
 You can see the build report: To Do
 
