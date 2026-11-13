@@ -14,7 +14,7 @@
 ## Introduction
 **Supreme Fart Machine** is a PCB and faceplate for [Chuck D. Bones'](https://forum.pedalpcb.com/threads/this-week-on-the-breadboard-the-ehx-ripped-speaker.30266/) reworking of the EHX Ripped Speaker. Chuck dropped the op-amps and the input buffer, redid the fuzz, and swapped the active tone circuit for a Big Muff style tone control followed by a BS170 MOSFET buffer. The Rip control moves the bias of Q3 from cutoff to saturation, so it goes from a splatty, gated fuzz to wide open. It has over 80 dB of gain, so there's no clean setting unless you roll the guitar's volume back. The name is Chuck's: "Ripper Fuzz" was already taken. The circuit design is all Chuck's (Celestial Engineering on the board and faceplate).
 
-The faceplate art is a Minion with a fart gun, and his goggle eye lights up with the status LED.
+The faceplate has a Minion with a fart gun on it, and his goggle eye lights up with the status LED.
 
 You can see the build report: To Do
 
@@ -41,14 +41,7 @@ The back is shown as viewed from the back of the board.
 Gerbers: [GERBER-Supreme-Fart-Machine-r2026-10-09.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Supreme-Fart-Machine/GERBER-Supreme-Fart-Machine-r2026-10-09.zip)
 
 ## Faceplate
-
-| Faceplate | Lit |
-|-----------|-----|
-| ![Faceplate](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Supreme-Fart-Machine/supreme-fart-machine-faceplate-2026-10-23.png) | ![Faceplate lit](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Supreme-Fart-Machine/supreme-fart-machine-faceplate-lit-yellow.png) |
-
-Gerbers: [GERBER-Supreme-Fart-Machine-Faceplate-r2026-10-23.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Supreme-Fart-Machine/GERBER-Supreme-Fart-Machine-Faceplate-r2026-10-23.zip)
-
-The goggle eye is a window in the faceplate, so the status LED shines through it. No silkscreen is printed over the pupil, so it stays black when lit.
+The faceplate isn't posted here. It is a black 125B plate with the jack labels (OUT, 9V, IN) across the top, Level and Rip over Tone and Fuzz, each in a knob ring with a curved label, and a Minion firing a fart gun above the title, SUPREME FART MACHINE, in bubble letters. The Minion's goggle eye is a window in the plate, so the status LED shines through it, and the pupil stays black. Cryptid Effects and Celestial Engineering run along the bottom under the footswitch.
 
 ## Tayda Drill Template
 The pedal is designed to use a 125B enclosure. Drill template: To Do
@@ -138,11 +131,10 @@ The pedal is designed to use a 125B enclosure. Drill template: To Do
 
 [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/80x15.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The Supreme Fart Machine circuit was designed by Chuck D. Bones (Celestial Engineering). The Minion on the faceplate belongs to Illumination and is not covered by this license.
+This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The Supreme Fart Machine circuit was designed by Chuck D. Bones (Celestial Engineering).
 
 ## Versions
-* **2026.10.09** - PCB, verified with a build. Faceplate: first version.
-* **2026.10.23** - Faceplate: 1 mm pilot holes added at the cutouts so the fab house sees a drill file. Verified.
+* **2026.10.09** - PCB, verified with a build.
 
 ---
 Files for this pedal live in the main repository: [Supreme-Fart-Machine/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Supreme-Fart-Machine)
