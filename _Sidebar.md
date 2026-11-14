@@ -8,6 +8,7 @@
 * [[MOSFET Driver Redux|MOSFET-Driver-Redux]]
 * [[Proteus]]
 * [[Supreme Fart Machine|Supreme-Fart-Machine]]
+* [[The Talasam|The-Talasam]]
 
 **Utility boards**
 * [[3PDT All Lugs|3PDT-All-Lugs]]
