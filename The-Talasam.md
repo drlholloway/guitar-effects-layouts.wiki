@@ -127,7 +127,7 @@ The pedal is designed to use a 125B enclosure. Drill template: To Do
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The Bulgarian Fuzz circuit comes from a vintage Bulgarian schematic, as redrawn by PCB Guitar Mania.
 
 ## Versions
-* **2026.10.12** - PCB, first version. Not verified yet.
+* **2026.10.12** - PCB, verified with a build.
 
 ---
 Files for this pedal live in the main repository: [The-Talasam/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/The-Talasam)
