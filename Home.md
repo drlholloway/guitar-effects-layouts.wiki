@@ -9,7 +9,7 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone. Each page 
 | [MOSFET Driver Redux](MOSFET-Driver-Redux) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' MOSFET Driver Redux, a Timmy style op-amp stage into two MOSFET gain stages, with a Tube Driver styled faceplate. |
 | [Proteus](Proteus) | Verified | 125B | A PCB and faceplate for MicTester's Si Tone Bender, a four 2N5088 fuzz with Girth, Bias and Volts controls. |
 | [Supreme Fart Machine](Supreme-Fart-Machine) | Verified | 125B | A PCB for Chuck D. Bones' Supreme Fart Machine, his reworked EHX Ripped Speaker: a three transistor fuzz with a Rip gating control. |
-| [The Talasam](The-Talasam) | Verified | 125B | A PCB for the Bulgarian Fuzz, a three transistor NPN germanium fuzz with Gain, Depth and a Compensation switch. |
+| [The Talasam](The-Talasam) | Verified | 125B | A PCB and faceplate for the Bulgarian Fuzz, a three transistor NPN germanium fuzz with Gain, Depth and a Compensation switch. |
 
 ## Utility boards
 

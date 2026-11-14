@@ -12,9 +12,9 @@
 7. [Notes](#notes)
 
 ## Introduction
-**The Talasam** is a PCB for the Bulgarian Fuzz, a three transistor germanium fuzz from a vintage Bulgarian schematic, redrawn by [PCB Guitar Mania](https://pcbguitarmania.com/?p=24171). Q1 is a single gain stage, and Q2 and Q3 are a direct-coupled pair with the Gain control in a feedback loop from Q3's emitter back to Q2's base. Depth blends a signal taken from the Q2 / Q3 emitters into the output through C6, and the Compensation switch adds a diode from Q3's output back to Q2's input for a second voicing. A passive tone control and the Level control follow.
+**The Talasam** is a PCB and faceplate for the Bulgarian Fuzz, a three transistor germanium fuzz from a vintage Bulgarian schematic, redrawn by [PCB Guitar Mania](https://pcbguitarmania.com/?p=24171). Q1 is a single gain stage, and Q2 and Q3 are a direct-coupled pair with the Gain control in a feedback loop from Q3's emitter back to Q2's base. Depth blends a signal taken from the Q2 / Q3 emitters into the output through C6, and the Compensation switch adds a diode from Q3's output back to Q2's input for a second voicing. A passive tone control and the Level control follow.
 
-The Talasam is a shapeless, shadowy spirit from Bulgarian folklore, the ghost that haunts a building. It is drawn on the front of the board.
+The Talasam is a shapeless, shadowy spirit from Bulgarian folklore, the ghost that haunts a building. It is drawn on the front of the board and on the faceplate, where its faceless hood lights up with the status LED.
 
 You can see the build report: To Do
 
@@ -42,7 +42,24 @@ The back is shown as viewed from the back of the board.
 Gerbers: [GERBER-The-Talasam-r2026-10-12.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/The-Talasam/GERBER-The-Talasam-r2026-10-12.zip)
 
 ## Faceplate
-The faceplate isn't posted yet.
+
+| Faceplate | Lit |
+|-----------|-----|
+| ![Faceplate](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Talasam/the-talasam-faceplate-2026-10-23.png) | ![Faceplate lit blue](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Talasam/the-talasam-faceplate-lit-blue.png) |
+
+Gerbers: [GERBER-The-Talasam-Faceplate-r2026-10-23.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/The-Talasam/GERBER-The-Talasam-Faceplate-r2026-10-23.zip)
+
+The faceplate is lettered in Bulgarian. The opening of the Talasam's hood is a window in the plate, so the status LED shines through it.
+
+| Faceplate | English | Control |
+|-----------|---------|---------|
+| ТАЛАСЪМЪТ | The Talasam | Title |
+| НИВО | Level | VR4 |
+| УСИЛВАНЕ | Gain | VR1 |
+| ТОН | Tone | VR3 |
+| ДЪЛБОЧИНА | Depth | VR2 |
+| КОМПЕНСАЦИЯ | Compensation | SW1: up = ИЗКЛ (off), down = ВКЛ (on) |
+| ИЗХОД / 9V / ВХОД | Out / 9V / In | Jacks |
 
 ## Tayda Drill Template
 The pedal is designed to use a 125B enclosure. Drill template: To Do
@@ -88,7 +105,7 @@ The pedal is designed to use a 125B enclosure. Drill template: To Do
 |----------------|---------|--------------------|
 | D2             | 1N4148  | Compensation diode |
 | D100           | 1N5817  |                    |
-| D101           | LED 3mm | Status LED. Choose your poison, 5mm works as well. |
+| D101           | LED 3mm | Status LED, lights the Talasam's hood on the faceplate. Choose your poison, 5mm works as well. |
 
 ### Transistors
 
@@ -127,7 +144,8 @@ The pedal is designed to use a 125B enclosure. Drill template: To Do
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The Bulgarian Fuzz circuit comes from a vintage Bulgarian schematic, as redrawn by PCB Guitar Mania.
 
 ## Versions
-* **2026.10.12** - PCB, verified with a build.
+* **2026.10.12** - PCB, verified with a build. Faceplate: first version.
+* **2026.10.23** - Faceplate: 1 mm pilot holes added at the cutouts so the fab house sees a drill file.
 
 ---
 Files for this pedal live in the main repository: [The-Talasam/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/The-Talasam)
