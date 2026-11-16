@@ -35,13 +35,13 @@ You can see the build report: To Do
 
 | Front | Back |
 |-------|------|
-| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Fresno-Nightcrawler/fresno-nightcrawler-pcb-front-2026-11-14.png) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Fresno-Nightcrawler/fresno-nightcrawler-pcb-back-2026-11-14.png) |
+| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Fresno-Nightcrawler/fresno-nightcrawler-pcb-front-2026-11-15.png) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Fresno-Nightcrawler/fresno-nightcrawler-pcb-back-2026-11-15.png) |
 
 The back is shown as viewed from the back of the board.
 
-The r2026.11.14 gerbers are the verified r2026.10.15 layout with one small silkscreen label nudged. The traces and parts are unchanged, and the revision printed on the board still reads r2026.10.15.
+The r2026.11.15 board is the verified r2026.10.15 layout with only the silkscreen changed: one small label nudged and the revision text updated. The traces and parts are unchanged.
 
-Gerbers: [GERBER-Fresno-Nightcrawler-r2026-11-14.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Fresno-Nightcrawler/GERBER-Fresno-Nightcrawler-r2026-11-14.zip)
+Gerbers: [GERBER-Fresno-Nightcrawler-r2026-11-15.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Fresno-Nightcrawler/GERBER-Fresno-Nightcrawler-r2026-11-15.zip)
 
 ## Faceplate
 
@@ -134,7 +134,7 @@ This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attributio
 ## Versions
 * **2026.10.15** - PCB, verified with a build. Faceplate: first version.
 * **2026.10.23** - Faceplate: 1 mm pilot holes added at the cutouts so the fab house sees a drill file. Verified.
-* **2026.11.14** - PCB: silkscreen only, one label moved. Traces and parts unchanged.
+* **2026.11.15** - PCB: silkscreen only, one label moved and the revision text updated. Traces and parts unchanged.
 
 ---
 Files for this pedal live in the main repository: [Fresno-Nightcrawler/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Fresno-Nightcrawler)
