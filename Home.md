@@ -3,6 +3,7 @@ Guitar Effect Pedal Layouts that I've made for sharing with everyone. Each page 
 | Pedal | Status | Enclosure | Description |
 |-------|--------|-----------|-------------|
 | [Biggus Dickus](Biggus-Dickus) | Verified | 125B | A PCB and faceplate for Chuck D. Bones' Biggus Dickus circuit, with a bias trimmer and eyes that light up as you play. |
+| [Colonel Angus](Colonel-Angus) | Not verified | 125B | A PCB and faceplate for Chuck D. Bones' Colonel Angus, his stripped-down Steel Panther Pussy Melter: a CA3140 stage with LED clipping into a biased BS170 stage. |
 | [The Everlasting Tantrum v2](The-Everlasting-Tantrum-v2) | Verified | 1590BB | My take on an unreleased DOD and Devi Ever collaboration with some fun modifications. |
 | [Fresno Nightcrawler](Fresno-Nightcrawler) | Verified | 125B | A PCB and faceplate for The Tone God's Christine, a CD4049 oscillating glitch fuzz with Freq and Power Starve controls. |
 | [Ground Fault](Ground-Fault) | Verified | 125B | A PCB of Fuzzhugger FX's long out of production Arc Flash, made from a trace on PedalPCB. |

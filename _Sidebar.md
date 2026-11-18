@@ -2,6 +2,7 @@
 
 **Pedals**
 * [[Biggus Dickus|Biggus-Dickus]]
+* [[Colonel Angus|Colonel-Angus]]
 * [[The Everlasting Tantrum v2|The-Everlasting-Tantrum-v2]]
 * [[Fresno Nightcrawler|Fresno-Nightcrawler]]
 * [[Ground Fault|Ground-Fault]]
