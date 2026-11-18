@@ -141,8 +141,8 @@ The pedal is designed to use a 125B enclosure. Drill template: To Do
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The Colonel Angus circuit was designed by Chuck D. Bones (Celestial Engineering).
 
 ## Versions
-* **2026.10.16** - PCB, first version. Faceplate: first version. Not verified yet.
-* **2026.10.23** - Faceplate: 1 mm pilot holes added at the cutouts so the fab house sees a drill file.
+* **2026.10.16** - PCB, verified with a build. Faceplate: first version.
+* **2026.10.23** - Faceplate: 1 mm pilot holes added at the cutouts so the fab house sees a drill file. Verified.
 
 ---
 Files for this pedal live in the main repository: [Colonel-Angus/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Colonel-Angus)
