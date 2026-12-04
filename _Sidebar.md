@@ -18,6 +18,7 @@
 * [[3PDT LED Board|3PDT-LED-Board]]
 * [[3PDT Utility Board|3PDT-Utility-Board]]
 * [[4PDT Order Switcher|4PDT-Order-Switcher]]
+* [[Soft Touch IO Board|Soft-Touch-IO-Board]]
 
 **Hosted boards**
 * [[Boneyard Hoof|Boneyard-Hoof]]
