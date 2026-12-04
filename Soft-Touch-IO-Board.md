@@ -1,6 +1,6 @@
 ### Not Verified, all this can change
 
-> ℹ️ **Note:** This board hasn't been built yet.
+> ℹ️ **Note:** This board hasn't been built and tested as it is, but the same power protection and soft touch bypass circuit is in use in pedals I sell, so it should work.
 
 > ⚠️ **Important:** The footswitch does nothing until the ATtiny412 is programmed. Flash it with the [Sheepylove MCU code](https://github.com/szukalski/sheepylove-mcu) (the `ATtiny412` folder) over the UPDI pads.
 
@@ -120,7 +120,7 @@ Program it through the UPDI header (GND, 5V, UPDI) with a UPDI programmer such a
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The firmware is Sheepylove's and is not covered by this license.
 
 ## Versions
-* **2026.12.04** - First release. The board hasn't been built yet.
+* **2026.12.04** - First release. The board itself hasn't been built yet; the circuit is proven in other builds.
 
 ---
 Files for this board live in the main repository: [Utility-Boards/Soft-Touch-IO-Board/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Utility-Boards/Soft-Touch-IO-Board)
