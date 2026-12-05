@@ -94,7 +94,7 @@ The board mounts with the parts facing into the enclosure, so the pads are wired
 
 | Component Name | Value | Note |
 |----------------|-------|------|
-| J1 | DC jack | Board mount 2.1 mm barrel jack, [Tayda A-4118](https://www.taydaelectronics.com/dc-power-jack-2-1mm-barrel-type-pcb-mount.html). The footprint is drawn for the Würth 694106301002; the Tayda jack has the same pin layout but hasn't been test fitted |
+| J1 | DC jack | Board mount 2.1 mm barrel jack, Würth 694106301002 (the footprint is drawn for it). The [Tayda A-4118](https://www.taydaelectronics.com/dc-power-jack-2-1mm-barrel-type-pcb-mount.html) has the same pin layout and should fit too, but hasn't been test fitted |
 | J2 - IN, J3 - OUT | 1/4" mono jack | Tayda A-6976 |
 | J4 - UPDI | 3 pin header | Programming |
 | J5 - EFFECT | 4 pads | IN, -, SW, OUT |
