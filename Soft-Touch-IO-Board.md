@@ -33,11 +33,13 @@ The back is shown as viewed from the back of the board. The board is 57.6 x 31.1
 
 All of the surface mount parts are on the front, the same side as the jacks, so the board can be assembled on one side.
 
-Gerbers: [GERBER-Soft-Touch-IO-Board-r2026-12-04.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Utility-Boards/Soft-Touch-IO-Board/GERBER-Soft-Touch-IO-Board-r2026-12-04.zip)
+Gerbers: [GERBER-Soft-Touch-IO-Board-r2026-12-05.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Utility-Boards/Soft-Touch-IO-Board/GERBER-Soft-Touch-IO-Board-r2026-12-05.zip)
 
 Assembly files for the surface mount parts: [BOM](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Utility-Boards/Soft-Touch-IO-Board/BOM-Soft-Touch-IO-Board.csv) and [CPL](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Utility-Boards/Soft-Touch-IO-Board/CPL-Soft-Touch-IO-Board.csv)
 
 ## Pads
+
+The board mounts with the parts facing into the enclosure, so the pads are wired from the back. Seen from the back, the EFFECT pads read IN, -, SW, OUT from left to right, so the wires run straight to the effect board without crossing.
 
 | Pad | Connects to |
 |-----|-------------|
@@ -120,6 +122,7 @@ Program it through the UPDI header (GND, 5V, UPDI) with a UPDI programmer such a
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The firmware is Sheepylove's and is not covered by this license.
 
 ## Versions
+* **2026.12.05** - EFFECT pads turned around: they now read IN, -, SW, OUT from the back of the board, the side you wire from.
 * **2026.12.04** - First release. The board itself hasn't been built yet; the circuit is proven in other builds.
 
 ---
