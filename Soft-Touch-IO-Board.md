@@ -122,7 +122,7 @@ Program it through the UPDI header (GND, 5V, UPDI) with a UPDI programmer such a
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike). The firmware is Sheepylove's and is not covered by this license.
 
 ## Versions
-* **2026.12.05** - EFFECT pads turned around: they now read IN, -, SW, OUT from the back of the board, the side you wire from.
+* **2026.12.05** - EFFECT pads turned around: they now read IN, -, SW, OUT from the back of the board, the side you wire from. Traces tidied.
 * **2026.12.04** - First release. The board itself hasn't been built yet; the circuit is proven in other builds.
 
 ---
