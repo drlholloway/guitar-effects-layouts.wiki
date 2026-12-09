@@ -123,7 +123,7 @@ The rotary switch stands on its own small round board, which comes joined to the
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
 
 ## Versions
-* **2026.12.09** - First release. The board hasn't been built yet.
+* **2026.12.09** - First release. The board hasn't been built yet. The name and revision are on the back silk, above the BLEND pot.
 
 ---
 Files for this board live in the main repository: [Utility-Boards/4P3T-Circuit-Order-and-Blender/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Utility-Boards/4P3T-Circuit-Order-and-Blender)
