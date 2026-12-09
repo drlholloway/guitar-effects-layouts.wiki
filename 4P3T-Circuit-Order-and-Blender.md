@@ -31,7 +31,7 @@ The controls are in one column (BLEND, PHASE, ORDER from top to bottom) on a boa
 ## PCB
 | Front | Back |
 |-------|------|
-| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-front.png) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-back.png) |
+| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-front.png?v=2) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-back.png?v=2) |
 
 The back is shown as viewed from the back of the board. The main board is 35.2 x 87.7 mm; with the rotary's daughterboard beside it the panel is 66.7 x 87.7 mm.
 
