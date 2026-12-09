@@ -17,6 +17,7 @@
 * [[3PDT Kitchen Sink Board|3PDT-Kitchen-Sink-Board]]
 * [[3PDT LED Board|3PDT-LED-Board]]
 * [[3PDT Utility Board|3PDT-Utility-Board]]
+* [[4P3T Circuit Order and Blender|4P3T-Circuit-Order-and-Blender]]
 * [[4PDT Order Switcher|4PDT-Order-Switcher]]
 * [[Soft Touch IO Board|Soft-Touch-IO-Board]]
 
