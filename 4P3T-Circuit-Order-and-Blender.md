@@ -26,12 +26,12 @@ In the parallel position the BLEND pot sweeps from one effect to the other. The 
 The controls are in one column (BLEND, PHASE, ORDER from top to bottom) on a board 35.2 mm wide, so it can stand between two 125B-size boards in a 1590DD.
 
 ## Schematic
-![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-schematic.svg)
+![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-schematic.svg?v=2)
 
 ## PCB
 | Front | Back |
 |-------|------|
-| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-front.png?v=2) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-back.png?v=2) |
+| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-front.png?v=3) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-back.png?v=3) |
 
 The back is shown as viewed from the back of the board. The main board is 35.2 x 87.7 mm; with the rotary's daughterboard beside it the panel is 66.7 x 87.7 mm.
 
@@ -64,6 +64,7 @@ Assembly files for the surface mount parts: [BOM](https://github.com/drlholloway
 | R13, R15, R29, R30, R31 | 560 | |
 | R18, R19, R20, R21 | 15K | |
 | R22 | 47K | |
+| R32 | 11K | |
 
 ### Capacitors
 
@@ -123,7 +124,7 @@ The rotary switch stands on its own small round board, which comes joined to the
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
 
 ## Versions
-* **2026.12.09** - First release. The board hasn't been built yet. The name and revision are on the back silk, above the BLEND pot.
+* **2026.12.09** - First release. The board hasn't been built yet. The name and revision are on the back silk, above the BLEND pot. The blend mixer is non-inverting (R32), so the parallel position keeps the same polarity as the two series positions.
 
 ---
 Files for this board live in the main repository: [Utility-Boards/4P3T-Circuit-Order-and-Blender/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Utility-Boards/4P3T-Circuit-Order-and-Blender)
