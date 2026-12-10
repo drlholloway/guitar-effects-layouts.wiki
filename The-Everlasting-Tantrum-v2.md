@@ -56,7 +56,7 @@ The figure in the middle of the logo is lit from behind by the status LED:
 | ![Faceplate lit red](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Everlasting-Tantrum/the-everlasting-tantrum-v2-faceplate-lit-red.png) | ![Faceplate lit blue](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/The-Everlasting-Tantrum/the-everlasting-tantrum-v2-faceplate-lit-blue.png) |
 
 ## Tayda Drill Template
-The pedal is designed to use a 1590BB enclosure. Drill template: To Do
+The pedal is designed to use a 1590BB enclosure. You can purchase an enclosure from Tayda and use the following template: [The Everlasting Tantrum v2 Drill Template](https://drill.taydakits.com/box-designs/new?public_key=blhoMlgzWDI2aXZNcWd3V3g2aE5wZz09Cg==).
 
 ## BOM
 
