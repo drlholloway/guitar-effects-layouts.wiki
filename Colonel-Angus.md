@@ -49,7 +49,7 @@ Gerbers: [GERBER-Colonel-Angus-r2026-10-16.zip](https://github.com/drlholloway/g
 
 Gerbers: [GERBER-Colonel-Angus-Faceplate-r2026-10-23.zip](https://github.com/drlholloway/guitar-effects-layouts/raw/main/Colonel-Angus/GERBER-Colonel-Angus-Faceplate-r2026-10-23.zip)
 
-The Colonel's sunglass lenses and tongue are windows in the faceplate. The single status LED sits between them, so its light reaches each window sideways through the board and they glow softly rather than brightly.
+The Colonel's sunglass lenses and tongue are windows in the faceplate. The single status LED sits between them, under the 18 mm hole in the [drill template](#tayda-drill-template), so it lights the windows from directly behind.
 
 ## Tayda Drill Template
 The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [Colonel Angus Drill Template](https://drill.taydakits.com/box-designs/new?public_key=cTBSbm43d2N1Q3hnbTYyZXp2UEsxZz09Cg==).
