@@ -52,7 +52,9 @@ Gerbers: [GERBER-Colonel-Angus-Faceplate-r2026-10-23.zip](https://github.com/drl
 The Colonel's sunglass lenses and tongue are windows in the faceplate. The single status LED sits between them, so its light reaches each window sideways through the board and they glow softly rather than brightly.
 
 ## Tayda Drill Template
-The pedal is designed to use a 125B enclosure. Drill template: To Do
+The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [Colonel Angus Drill Template](https://drill.taydakits.com/box-designs/new?public_key=cTBSbm43d2N1Q3hnbTYyZXp2UEsxZz09Cg==).
+
+The template lines up with the faceplate. Besides the pots, the Humidity toggle and the footswitch, it has an 18 mm hole behind the sunglasses and tongue, centered on the status LED (D4), so the LED lights the windows from directly behind. The DC and audio jack holes on the top are the same as the Ground Fault's.
 
 ## BOM
 

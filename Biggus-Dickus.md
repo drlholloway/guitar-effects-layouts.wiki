@@ -50,7 +50,9 @@ Gerbers: [BiggusDickus-Faceplate-r2026-08-20-GERBER.zip](https://github.com/drlh
 The render shows the default green solder mask, the one in the photos was ordered in black.
 
 ## Tayda Drill Template
-The pedal is designed to use a 125B enclosure. Drill template: To Do
+The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [Biggus Dickus Drill Template](https://drill.taydakits.com/box-designs/new?public_key=dGgvdnVucWhSNWZrTVZIU3cweUdRUT09Cg==).
+
+The template lines up with the faceplate. Besides the pots, switches and footswitch, it has two 10.2 mm holes for the lights: one behind the eyes for D102 and D103, and one behind the helmet for the indicator LED (D101, laid flat as described in the [notes](#notes)). The DC and audio jack holes on the top are the same as the Ground Fault's.
 
 ## BOM
 
