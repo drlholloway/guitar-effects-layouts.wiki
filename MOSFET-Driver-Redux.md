@@ -53,7 +53,9 @@ Gerbers: [MosfetDriverRedux-Faceplate-r2026-10-15-GERBER.zip](https://github.com
 The render shows the default green solder mask, the one in the photos was ordered in black. The faceplate in the photos is the first version: its pot holes were spaced wider than the board's, and the Voice switch was labeled Tight / Low · Gain / Loud. The r2026.10.15 faceplate moves the pot holes to match the board and labels the middle position Lo.
 
 ## Tayda Drill Template
-The pedal is designed to use a 125B enclosure. Drill template: To Do
+The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [MOSFET Driver Redux Drill Template](https://drill.taydakits.com/box-designs/new?public_key=Y2FGT3VGU3ltalVESUtVVjFxaCtwUT09Cg==).
+
+The template lines up with the faceplate. It matches the r2026.10.15 faceplate, not the first version in the photos. Besides the pots, the Voice switch and the footswitch, it has a 10.2 mm hole behind the tube, which also clears the status LED (D101) at the tube's base. The DC and audio jack holes on the top are the same as the Ground Fault's.
 
 ## BOM
 

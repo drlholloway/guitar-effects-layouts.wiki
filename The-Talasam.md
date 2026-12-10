@@ -62,7 +62,9 @@ The faceplate is lettered in Bulgarian. The opening of the Talasam's hood is a w
 | ИЗХОД / 9V / ВХОД | Out / 9V / In | Jacks |
 
 ## Tayda Drill Template
-The pedal is designed to use a 125B enclosure. Drill template: To Do
+The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [The Talasam Drill Template](https://drill.taydakits.com/box-designs/new?public_key=aExqYW5CMWtwQTZ2K21Hb0VCUC8xZz09Cg==).
+
+The template lines up with the faceplate. Besides the pots, the Compensation toggle and the footswitch, it has a 10.2 mm hole behind the Talasam's hood for the status LED (D101). The DC and audio jack holes on the top are the same as the Ground Fault's.
 
 ## BOM
 

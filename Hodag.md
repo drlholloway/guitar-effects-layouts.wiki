@@ -51,7 +51,9 @@ Gerbers: [GERBER-Hodag-Faceplate-r2026-10-23.zip](https://github.com/drlholloway
 The Hodag's mouth is a window in the faceplate, so the status LED shines through it.
 
 ## Tayda Drill Template
-The pedal is designed to use a 125B enclosure. Drill template: To Do
+The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [Hodag Drill Template](https://drill.taydakits.com/box-designs/new?public_key=OEFLdDY1cHllYUh3VTFzYjhOdWRUQT09Cg==).
+
+The template lines up with the faceplate. Besides the pots and the footswitch, it has a 10.2 mm hole behind the Hodag's mouth for the status LED (D101). The DC and audio jack holes on the top are the same as the Ground Fault's.
 
 ## BOM
 

@@ -42,7 +42,9 @@ Gerbers: [GERBER-Supreme-Fart-Machine-r2026-10-09.zip](https://github.com/drlhol
 The faceplate isn't posted here. It is a black 125B plate with the jack labels (OUT, 9V, IN) across the top, Level and Rip over Tone and Fuzz, each in a knob ring with a curved label, and a Minion firing a fart gun above the title, SUPREME FART MACHINE, in bubble letters. The Minion's goggle eye is a window in the plate, so the status LED shines through it, and the pupil stays black. Cryptid Effects and Celestial Engineering run along the bottom under the footswitch.
 
 ## Tayda Drill Template
-The pedal is designed to use a 125B enclosure. Drill template: To Do
+The pedal is designed to use a 125B enclosure. You can purchase an enclosure from Tayda and use the following template: [Supreme Fart Machine Drill Template](https://drill.taydakits.com/box-designs/new?public_key=NmFrTG1oQTFWd2dqSUpkVnY1MnVHQT09Cg==).
+
+The template lines up with the faceplate. Besides the pots and the footswitch, it has a 10.2 mm hole behind the Minion's goggle eye for the status LED (D2). The DC and audio jack holes on the top are the same as the Ground Fault's.
 
 ## BOM
 
