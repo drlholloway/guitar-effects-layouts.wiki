@@ -26,12 +26,12 @@ In the parallel position the BLEND pot sweeps from one effect to the other. The 
 The controls are in one column (BLEND, PHASE, ORDER from top to bottom) on a board 35.2 mm wide, so it can stand between two 125B-size boards in a 1590DD.
 
 ## Schematic
-![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-schematic.svg?v=2)
+![Schematic](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-schematic.svg?v=3)
 
 ## PCB
 | Front | Back |
 |-------|------|
-| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-front.png?v=3) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-back.png?v=3) |
+| ![PCB Front](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-front.png?v=4) | ![PCB Back](https://raw.githubusercontent.com/drlholloway/guitar-effects-layouts/main/Utility-Boards/4P3T-Circuit-Order-and-Blender/4p3t-circuit-order-and-blender-pcb-back.png?v=4) |
 
 The back is shown as viewed from the back of the board. The main board is 35.2 x 87.7 mm; with the rotary's daughterboard beside it the panel is 66.7 x 87.7 mm.
 
@@ -60,6 +60,7 @@ Assembly files for the surface mount parts: [BOM](https://github.com/drlholloway
 | R1, R2, R3 | 10K | LED current limiting resistors |
 | R4, R5, R6, R7, R100, R101 | 10K | |
 | R8, R9, R10, R11, R26, R27, R28 | 1M | |
+| R33, R34, R35, R36 | 1M | Hold the switched nodes while a switch is between contacts, against switching pops |
 | R12, R14, R16, R17, R23, R24, R25 | 100K | |
 | R13, R15, R29, R30, R31 | 560 | |
 | R18, R19, R20, R21 | 15K | |
@@ -124,7 +125,7 @@ The rotary switch stands on its own small round board, which comes joined to the
 This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attribution, Non-commercial, Share-alike).
 
 ## Versions
-* **2026.12.09** - First release. The board hasn't been built yet. The name and revision are on the back silk, above the BLEND pot. The blend mixer is non-inverting (R32), so the parallel position keeps the same polarity as the two series positions.
+* **2026.12.09** - First release. The board hasn't been built yet. The name and revision are on the back silk, above the BLEND pot. The blend mixer is non-inverting (R32), so the parallel position keeps the same polarity as the two series positions. Four 1M resistors (R33 to R36) hold the PHASE stage's input and the rotary's commons while a switch is between contacts, to reduce switching pops.
 
 ---
 Files for this board live in the main repository: [Utility-Boards/4P3T-Circuit-Order-and-Blender/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Utility-Boards/4P3T-Circuit-Order-and-Blender)
