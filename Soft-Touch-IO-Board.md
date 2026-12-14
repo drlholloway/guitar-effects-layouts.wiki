@@ -1,6 +1,4 @@
-### Not Verified, all this can change
-
-> ℹ️ **Note:** This board hasn't been built and tested as it is, but the same power protection and soft touch bypass circuit is in use in pedals I sell, so it should work.
+### Verified
 
 > ⚠️ **Important:** The footswitch does nothing until the ATtiny412 is programmed. Flash it with the [Sheepylove MCU code](https://github.com/szukalski/sheepylove-mcu) (the `ATtiny412` folder) over the UPDI pads.
 
@@ -113,7 +111,7 @@ Program it through the UPDI header (GND, 5V, UPDI) with a UPDI programmer such a
 1. The supply is 9 V center negative. A reversed plug or too high a voltage is blocked rather than passed on to the effect.
 2. The status LED and its current limiting resistor go on the effect board, wired from 9 V to the SW pad, the same as with a 3PDT footswitch board.
 3. The effect's input is grounded in bypass.
-4. The jacks sit 15 mm either side of the DC jack. Check the fit against your effect board and enclosure before drilling; this board hasn't been test fitted in a 125B yet.
+4. The jacks sit 15 mm either side of the DC jack. Check the fit against your effect board and enclosure before drilling.
 
 ## Licensing
 
@@ -123,7 +121,8 @@ This layout is licensed with a Creative Commons BY-NC-SA 4.0 license (Attributio
 
 ## Versions
 * **2026.12.05** - EFFECT pads turned around: they now read IN, -, SW, OUT from the back of the board, the side you wire from. Traces tidied.
-* **2026.12.04** - First release. The board itself hasn't been built yet; the circuit is proven in other builds.
+* **2026.12.14** - Verified: built and confirmed working.
+* **2026.12.04** - First release.
 
 ---
 Files for this board live in the main repository: [Utility-Boards/Soft-Touch-IO-Board/](https://github.com/drlholloway/guitar-effects-layouts/tree/main/Utility-Boards/Soft-Touch-IO-Board)
