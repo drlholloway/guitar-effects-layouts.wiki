@@ -35,6 +35,7 @@ Boards other designers share for free, hosted here with their permission. They a
 |-------|---------|-----|-------------|
 | [Boneyard Hoof](Boneyard-Hoof) | Chuck D. Bones | Naegele Audio | Chuck's reworked EarthQuaker Devices Hoof: low-gain germanium clipping stages, a usable tone stack and a Fat switch. |
 | [Hybrid Fuzz Driver Deluxe](Hybrid-Fuzz-Driver-Deluxe) | Chuck D. Bones | Naegele Audio | Chuck's six-knob take on the Skreddy Hybrid Fuzz Driver, with a germanium second stage and a bias trimmer. |
+| [Latent Lemon Hurts](Latent-Lemon-Hurts) | Latent Lemon Audio, schematic by Naegele Audio | Cryptid Effects | Not verified. A modded Harmonic Percolator with an octave-down trimmer, laid out from the schematic in Naegele Audio's [original post](https://forum.pedalpcb.com/threads/latent-lemon-hurts-modded-harmonic-percolator-w-octave-down-schematic.26954/). |
 
 ## Hosted turret layouts
 

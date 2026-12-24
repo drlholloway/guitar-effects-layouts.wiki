@@ -24,6 +24,7 @@
 **Hosted boards**
 * [[Boneyard Hoof|Boneyard-Hoof]]
 * [[Hybrid Fuzz Driver Deluxe|Hybrid-Fuzz-Driver-Deluxe]]
+* [[Latent Lemon Hurts|Latent-Lemon-Hurts]]
 
 **Turret layouts (EfektPol)**
 * [[DOD 250 Overdrive Preamp|EfektPol-DOD-250]]
